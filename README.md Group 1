@@ -1,0 +1,167 @@
+<!--
+author:   TVET Studies Group Project
+email:    
+language: en
+narrator: US English Female
+comment:  Green Skills Compass: An AI-Supported Guidance Toolkit for TVET Counsellors (CC BY)
+-->
+
+# Green Skills Compass
+
+**An AI-Supported Guidance Toolkit for TVET Counsellors**
+
+*Toolkit | Sector: Construction (extendable to Automotive e-Mobility & Metalworking)*
+
+---
+
+## 1. Toolkit at a Glance
+
+| Item | Details |
+| :--- | :--- |
+| **Themes** | Career guidance (main); Greening; Digitalization (AI use); optional: Employment |
+| **Primary target group** | Guidance counsellors |
+| **Secondary target groups** | Teachers/trainers, TVET managers, learners, curriculum developers |
+| **Sector** | Construction (main); extendable to automotive (e-mobility) and metalworking |
+| **Tool types** | Self-assessment tools, checklists/worksheets, labour market data, training modules, case studies, operational guidelines, policy recommendations |
+| **Region** | Europe (examples from Germany/Austria, adaptable elsewhere) |
+| **SDGs** | SDG 4, 8, 9, 12, 13 (optional: SDG 10) |
+| **Format** | LiaScript `.md` and Word/PDF |
+| **Licence** | CC BY |
+
+---
+
+## 2. Problem Addressed & System Dynamics
+
+Green jobs are growing in trades such as construction, yet learners rarely hear about them in career guidance (Cedefop, 2012; Cedefop, 2019; International Labour Organization, 2019). Counsellors often lack up-to-date knowledge of green jobs and skills, and are adopting AI tools without clear rules on bias, privacy, and accuracy. To capture these interconnected challenges, the toolkit uses systems thinking (Meadows, 2008) and causal systems mapping to visualize key variables and feedback loops (Barbrook-Johnson & Penn, 2022).
+
+* **Interactive LOOPY Causal Model:** [Green Skills Compass Problem & Solution Loops](https://ncase.me/loopy/v1.1/?data=%5B%5B%5B3,490,58,1,%22Low%2520learner%2520awareness%22,0%5D,%5B4,704,58,1,%22Few%2520green%2520applicants%22,0%5D,%5B5,967,64,1,%22Few%2520green%2520workers%22,0%5D,%5B6,220,215,1,%22Counsellors%2520short%2520on%2520time%2520%22,1%5D,%5B7,502,235,1,%22Little%2520green%2520guidance%22,0%5D,%5B8,1046,222,1,%22Little%2520school%2520pressure%22,0%5D,%5B9,291,469,1,%22Toolkit%2520use%2520%22,4%5D,%5B10,616,515,1,%22Counsellor%2520green%2520knowledge%22,3%5D,%5B11,1046,485,1,%22Better%2520green%2520guidance%22,3%5D,%5B12,316,664,1,%22Schools%2520support%2520guidance%2520more%22,3%5D,%5B13,621,670,1,%22Green%2520training%2520demand%2520grows%22,3%5D,%5B14,1028,670,1,%22Leraners%2520choose%2520green%2520paths%22,3%5D,%5B15,689,343,1,%22AI%2520used%2520without%2520clear%2520rules%22,1%5D,%5B16,907,356,1,%22Unequal%2520access%2520to%2520guidancce%22,1%5D%5D,%5B%5B3,4,-19,1,0%5D,%5B6,7,24,1,0%5D,%5B4,5,14,1,0%5D,%5B15,16,-15,1,0%5D,%5B9,10,-16,1,0%5D,%5B7,10,-24,-1,0%5D,%5B14,13,25,1,0%5D,%5B13,12,-15,1,0%5D,%5B12,9,-17,1,0%5D,%5B10,15,9,-1,0%5D,%5B11,16,13,-1,0%5D,%5B11,14,-7,1,0%5D,%5B9,6,12,-1,0%5D,%5B10,11,-32,1,0%5D,%5B7,3,6,1,0%5D,%5B5,8,-16,1,0%5D,%5B8,7,-34,1,0%5D%5D,%5B%5B650,194,%22%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520%2520Problem%2520loop%22%5D,%5B224,542,%22Solution%2520loop%22%5D,%5B199,58,%22The%2520model%2520shows%2520the%2520problem%2520%250Awe%2520address%2520and%2520how%2520the%2520toolkit%2520changes%2520it.%2520%22%5D%5D,16%5D) (Case, 2016)
+* **Problem Loop:** Little green guidance → low learner awareness → few green applicants → few green-skilled workers → little school pressure to offer green guidance (compounded by counsellors being short on time, AI used without clear rules, and unequal access to guidance).
+* **Solution Loop:** Toolkit use → higher counsellor green knowledge → better green guidance → learners choose green paths → green training demand grows → schools support guidance more.
+
+### Insight Maker: 36-Month System Dynamics Simulation
+
+A 36-month illustrative web-based simulation built in Insight Maker (Fortmann-Roe, 2014) tested the internal behavior of the proposed model ([Insight Maker Model](https://insightmaker.com/insight/4cAwpG8Sz6XnyOWdnei1S5/Green-Skills-Compass-Proposed-Solution-Model)) using three stocks (**Counsellor Green Knowledge**, **Green Learners**, **School Support**) and four flows (**Knowledge Gain**, **Knowledge Decay**, **New Green Learners**, **Support Growth**) (Barbrook-Johnson & Penn, 2022; Meadows, 2008).
+
+| Indicator (Month 36) | Without Toolkit (`Switch = 0`) | With Toolkit (`Switch = 1`) |
+| :--- | :---: | :---: |
+| **Counsellor Green Knowledge** | Approx. 6.7 | Approx. 61 |
+| **Green Learners** | Approx. 247 | Approx. 520 |
+| **School Support** | 20 | Approx. 42 |
+
+> **Note:** These values are illustrative assumptions demonstrating model behavior—not empirical measurements or forecasts.
+
+---
+
+## 3. Target Users & Learning Outcomes
+
+* **Guidance counsellors (primary):** TVET schools and training centres; ~20–30 minutes per learner meeting; mixed digital skills; limited research time. Technology adoption depends on perceived usefulness and ease of use (Davis, 1989), and training follows adult learning principles (Knowles, 1984).
+* **Teachers/trainers:** Support learners with green skills content in their trade.
+* **TVET managers:** Decide on guidance policy, tools, and partnerships.
+* **Learners:** Use worksheets to explore green career paths.
+* **Curriculum developers:** Use competence descriptions to update programmes.
+
+### Learning Outcomes
+
+After using this toolkit, a counsellor can:
+1. Name at least five green jobs in a sector and their key skills.
+2. Run a green-skills interest check with a learner.
+3. Use AI to prepare guidance and explain its limits.
+4. Build a simple action plan for their institution.
+
+---
+
+## 4. Core Components
+
+1. **Self-assessment:** Counsellor green-guidance readiness check (knowledge, tools, partnerships).
+2. **Labour market fact sheet:** Green jobs per sector with required skills and training routes, aligned with national sustainability standards such as Germany’s *"Umweltschutz und Nachhaltigkeit"* profile (BIBB, 2021).
+3. **Learner worksheets:** Green-skills interest profile and career-path planner informed by vocational choice and social cognitive career theory (Holland, 1997; Lent et al., 1994).
+4. **Training module:** *"Using AI for career guidance"* (prompting, verification, bias, data protection).
+5. **Human approval checklist:** AI suggests, the counsellor decides.
+6. **Case studies:** 2–3 examples of apprentices moving into green specialisations, grounded in experiential learning (Kolb, 1984).
+7. **Guidelines for managers:** Embedding green guidance institution-wide (UNESCO, 2022).
+8. **Policy recommendations:** Short list for schools and policy makers.
+9. **Quiz and glossary:** Interactive LiaScript self-checks (LiaScript, n.d.).
+
+### Example: Green Jobs Fact Sheet (Construction)
+
+| Green Job | Key Skills | Training Route |
+| :--- | :--- | :--- |
+| **Solar installer** | Electrical basics, roof safety, system planning | Electrician or roofing apprenticeship + specialisation |
+| **Heat pump technician** | Heating systems, refrigerants, energy efficiency | Heating/sanitary apprenticeship + further training |
+| **Insulation / energy-retrofit worker** | Building physics, materials, moisture control | Construction trades + retrofit course |
+
+---
+
+## 5. Theoretical Foundation & SDGs
+
+* **Rauner (COMET Model):** Describes vocational competence levels (functional, procedural, holistic shaping), work-process knowledge, and sustainable work design to inform green competence descriptions (Rauner, 2021).
+* **Ott (Action-Oriented Learning):** Structures worksheets and case tasks around the complete action cycle: *inform, plan, decide, carry out, check, evaluate* (Ott, 2011).
+* **Sustainable Development Goals (United Nations, 2015):**
+  * **SDG 4 (Quality Education):** Better guidance and counsellor training.
+  * **SDG 8 (Decent Work & Economic Growth):** Matching learners to growing green jobs.
+  * **SDG 9 (Industry, Innovation & Infrastructure):** Innovation in construction and responsible AI use.
+  * **SDG 12 (Responsible Consumption & Production):** Skills for circular, resource-saving work.
+  * **SDG 13 (Climate Action):** Building the workforce for the green transition.
+  * **SDG 10 (Reduced Inequalities – optional):** Inclusive guidance for all learners.
+
+---
+
+## 6. Interactive Self-Check Quiz
+
+**Q1. In the toolkit's human-in-the-loop principle, who makes the final guidance decision?**
+
+[( )] The AI chatbot
+[(X)] The human counsellor
+[( )] The labour market database
+
+**Q2. In the 36-month Insight Maker simulation, what happens to Counsellor Green Knowledge when Toolkit Switch = 1?**
+
+[( )] It stays near 6.7
+[(X)] It rises to approximately 61
+[( )] It drops to 0
+
+**Q3. Which data-protection rule applies when counsellors use public AI tools?**
+
+[( )] Upload full learner CVs to improve accuracy
+[(X)] Never enter personal learner data into public AI tools
+[( )] Use AI outputs without checking for bias
+
+---
+
+## 7. References
+
+Barbrook-Johnson, P., & Penn, A. S. (2022). *Systems mapping: How to build and use causal models of systems*. Springer.
+
+BIBB. (2021). *Standard occupational profile positions, including "Umweltschutz und Nachhaltigkeit" (environmental protection and sustainability)*.
+
+Case, N. (2016). *LOOPY* [Software]. https://ncase.me/loopy
+
+Cedefop. (2012). *Green skills and environmental awareness in vocational education and training* (Research Paper No. 24).
+
+Cedefop. (2019). *Skills for green jobs: 2018 update*.
+
+Davis, F. D. (1989). Perceived usefulness, perceived ease of use, and user acceptance of information technology. *MIS Quarterly*, *13*(3), 319–340.
+
+Fortmann-Roe, S. (2014). Insight Maker: A general-purpose tool for web-based modeling & simulation. *Simulation Modelling Practice and Theory*, *47*, 28–45. https://doi.org/10.1016/j.simpat.2014.03.013
+
+Holland, J. L. (1997). *Making vocational choices* (3rd ed.). Psychological Assessment Resources.
+
+International Labour Organization. (2019). *Skills for a greener future: A global view*.
+
+Knowles, M. S. (1984). *The adult learner: A neglected species* (3rd ed.). Gulf Publishing.
+
+Kolb, D. A. (1984). *Experiential learning*. Prentice Hall.
+
+Lent, R. W., Brown, S. D., & Hackett, G. (1994). Toward a unifying social cognitive theory of career and academic interest, choice, and performance. *Journal of Vocational Behavior*, *45*(1), 79–122.
+
+LiaScript. (n.d.). *LiaScript*. https://liascript.github.io
+
+Meadows, D. H. (2008). *Thinking in systems: A primer*. Chelsea Green.
+
+Ott, B. (2011). *Grundlagen des beruflichen Lernens und Lehrens* (3rd ed.). Cornelsen.
+
+Rauner, F. (2021). *Measuring and developing professional competences in COMET: Method manual*. Springer.
+
+UNESCO. (2022). *Strategy for TVET (2022–2029): Transforming TVET for successful and just transitions*.
+
+United Nations. (2015). *Transforming our world: The 2030 Agenda for Sustainable Development*. https://sdgs.un.org/2030agenda
